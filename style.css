@@ -1,0 +1,135 @@
+@importurl('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root {
+--color-primary: #010326;
+  --color-secondary: #150140;
+  --color-accent: #AB47BC;
+  --color-text: #FFFFFF;
+  
+  --font-size-sm: 1rem;
+  --font-size-md: 2rem;
+    
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1.6rem;
+
+	
+}
+* {
+	padding: 0;
+	margin: 0;	
+	box-sizing: border-box;
+	
+}
+body {
+	min-height: 100vh;
+	font-family: 'Poppins', sans-serif;
+	background: var(--color-primary);
+}
+main {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+.form {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-sm);
+	background: var(--color-secondary);
+	color: var(--color-text);
+	padding: 30px;
+	border-radius: 25px;
+	box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+	max-width: 350px;
+
+	label {
+		font-size: var(--font-size-sm);
+		font-weight: 500;
+	}
+	
+	h1 {
+	font-size: var(--font-size-md);
+	}
+	
+	.input {
+		all: unset;
+		border-radius: 15px;		
+		border: 2px solid white;
+		padding: 8px 15px;
+		width: 88%;
+		font-weight: 300;		
+	}
+	
+	p {
+		margin: auto;
+		font-size: 0.8rem;
+	}
+}
+.btns {
+		border-radius: 8px;
+		padding: 5px;
+		text-align: center;
+		background: var(--color-accent);
+		border: none;
+		font-weight: 600;
+		color: white;
+		width: 100%;
+		
+	
+	}
+	
+.btns:hover {
+	box-shadow: inset 0px 5px 8px rgba(0,0,0,0.5);
+	
+}
+.form > .box {
+	position: relative;
+	
+			
+	}
+.box .fa-regular { 
+		position: absolute;
+		right: 2%;
+		top: 30%;	
+		background-color: var(--color-secondary);
+	}
+.res {
+	color: #FF2020;
+	font-size: 0.7rem;
+}
+@media screen and (max-width: 420px) {
+	main {
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	min-height: 100vh;
+	padding: 45px 0;
+	overflow-y: auto;
+}
+	.form {
+		display: flex;		
+		flex-direction: column;
+		gap: var(--spacing-sm);
+		background: var(--color-secondary);
+		color: var(--color-text);
+		padding: var(--spacing-md);
+		border-radius: 40px;
+		box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+		max-width: 90vw;
+	
+	}
+	.btns {
+		border-radius: 8px;
+		padding: 5px 0;
+		text-align: center;
+		background: var(--color-accent);
+		border: none;
+		font-weight: 600;
+		color: white;
+		width: 100%;
+		
+	}
+	
+}
+
+
+

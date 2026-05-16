@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+		<link href=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css " rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="signup.css">
+	</head>
+	<body>
+		<main>
+			<form class="form">
+				<h1 class="text-center">Cadastre-se!<br>É grátis!</h1>
+				<div class="caixa">
+					<div>
+						<label>Nome Completo:</label>
+						<input class="input" type="text" oninput="validarNome(this)">
+						<div class="aviso res"></div>
+						
+						<label class="num">Data de Nascimento:</label>
+						<input class="input" maxlength="8" oninput="nasc(this)">
+						<div class="aviso res"></div>
+						
+						<label for="email" >Email:</label>
+						<input class="input" id="email" type="email">
+						<div class="aviso res"></div>
+					</div>	
+					<div>
+						<label class="num">Celular:</label>
+						<input class="input" type="tel" maxlength="18" oninput="tel(this)" >
+						<div class="aviso res"></div>
+						<label>Senha:</label>
+						<input class="input" type="password">
+						<div class="aviso res"></div>
+						<label>Confirmar senha:</label>
+						<input class="input" type="password">
+						<div class="aviso res"></div>
+					</div>	
+				</div>	
+				<input type="button" class="btns" onclick="return cadastro()" value="Criar conta">
+				<p>Já possui uma conta?<a href="index.html"> Entrar</a></p>
+			</form>
+		</main>
+		<script src="signup.js">
+		
+		</script>
+	</body>
+</html>
